@@ -1,7 +1,7 @@
 # American McGee’s Alice OpenXR
 
 > [!IMPORTANT]
-> **[Download the Windows launcher](https://github.com/Monsterdeadwood/American-McGees-Alice-OpenXR/releases/tag/playtest-2026.12.08)** · **[Join the Flat2VR Discord](https://discord.gg/P4q9zt7ek)** · **[Report a playtest issue](https://github.com/Monsterdeadwood/American-McGees-Alice-OpenXR/issues)**
+> **[Download the Windows launcher](https://github.com/Monsterdeadwood/American-McGees-Alice-OpenXR/releases/tag/playtest-2026.12.08-r2)** · **[Join the Flat2VR Discord](https://discord.gg/P4q9zt7ek)** · **[Report a playtest issue](https://github.com/Monsterdeadwood/American-McGees-Alice-OpenXR/issues)**
 >
 > Play the original 2000 Alice in PC VR using the supported 2011 Windows game files.
 
@@ -11,7 +11,7 @@
 
 ## INSTALLATION
 
-1. Download **Alice-OpenXR-Launcher.zip** from the release. Extract the whole ZIP and run **RUN.bat**.
+1. Download the **launcher ZIP** from the release. Extract the whole ZIP and run **RUN.bat**.
 2. Open **Game files** and select your installed 2011 game folder or import your supported 2011 archive.
 3. Connect your PC VR headset. Open **Campaigns**, pick a stained-glass pane, install the selected preset if prompted, and choose **Play in VR**.
 
@@ -19,11 +19,13 @@
 
 - **Fight with the Vorpal Blade in your hand.** Swing the knife with your motion controller for close-range hits.
 - **Walk through Wonderland in stereo.** Look and lean with your headset. The right stick provides smooth turning and the launcher lets you adjust the OpenXR render scale.
-- **Choose a campaign through the stained glass.** Preview art, levels and encounter changes before installing. The launcher remembers your selection and can launch an installed preset directly.
+- **Choose a campaign through the stained glass.** Hover over a pane to compare the Cheshire Cat side by side. The preview follows the pointer and adjusts near screen edges. The launcher remembers your selection and can launch an installed preset directly.
 - **Play the recovered chess maps.** Dreamland brings its own story and three recovered chess maps. Its VRedux 1K option adds the shared 1K surfaces.
 - **Compare artwork and encounter changes.** VRedux pairs the Restored 1K artwork with the gameplay changes from Madly Enhanced 1.7.
 
 ![Stained-glass campaign selection in Alice OpenXR](campaigns.png)
+
+![The launcher compares Original 2011 and VRedux Cheshire Cat artwork](launcher-cat-preview.png)
 
 ## WHICH VERSION SHOULD I PLAY?
 
@@ -41,7 +43,7 @@
 
 ![A comparison of Cheshire Cat character looks from the Alice OpenXR campaign guide](cheshire-cat.jpg)
 
-To pause in VR, hold the **left Menu** button briefly. For playtest reports, include the campaign, headset, active OpenXR runtime and the relevant launcher or native log.
+To pause in VR, hold the **left Menu** button briefly. For playtest reports, include the campaign, headset, active OpenXR runtime and the relevant ZIP from **OpenXR → Session ZIPs**.
 
 Thanks to the authors of Full 1K Textures, VorpalFix, Madly Enhanced, Dreamland and Extreme Overkill. The launcher’s **Add-ons** pane lists the source pages for the installed projects.
 
