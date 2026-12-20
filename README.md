@@ -1,7 +1,7 @@
 # American McGee’s Alice OpenXR
 
 > [!IMPORTANT]
-> **[Download the Windows launcher](https://github.com/Monsterdeadwood/American-McGees-Alice-OpenXR/releases/tag/playtest-2026.12.11-r3)** · **[Join the Flat2VR Discord](https://discord.gg/P4q9zt7ek)** · **[Report a playtest issue](https://github.com/Monsterdeadwood/American-McGees-Alice-OpenXR/issues)**
+> **[Download the Windows launcher](https://github.com/Monsterdeadwood/American-McGees-Alice-OpenXR/releases/tag/playtest-2026.12.21-r5)** · **[Join the Flat2VR Discord](https://discord.gg/P4q9zt7ek)** · **[Report a playtest issue](https://github.com/Monsterdeadwood/American-McGees-Alice-OpenXR/issues)**
 >
 > Play the original 2000 Alice in PC VR using the supported 2011 Windows game files.
 
