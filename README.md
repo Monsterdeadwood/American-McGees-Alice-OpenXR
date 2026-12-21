@@ -1,7 +1,7 @@
 # American McGee’s Alice OpenXR
 
 > [!IMPORTANT]
-> **[Download the Windows launcher](https://github.com/Monsterdeadwood/American-McGees-Alice-OpenXR/releases/tag/playtest-2026.12.21-r5)** · **[Join the Flat2VR Discord](https://discord.gg/P4q9zt7ek)** · **[Report a playtest issue](https://github.com/Monsterdeadwood/American-McGees-Alice-OpenXR/issues)**
+> **[Download the Windows launcher ZIP](https://github.com/Monsterdeadwood/American-McGees-Alice-OpenXR/releases/download/playtest-2026.12.21-r5/Alice-OpenXR-Launcher-Weapons.zip)** · [R5 playtest notes](https://github.com/Monsterdeadwood/American-McGees-Alice-OpenXR/releases/tag/playtest-2026.12.21-r5) · **[Join the Flat2VR Discord](https://discord.gg/P4q9zt7ek)** · **[Report a playtest issue](https://github.com/Monsterdeadwood/American-McGees-Alice-OpenXR/issues)**
 >
 > Play the original 2000 Alice in PC VR using the supported 2011 Windows game files.
 
@@ -47,12 +47,25 @@ To pause in VR, hold the **left Menu** button briefly. For playtest reports, inc
 
 Thanks to the authors of Full 1K Textures, VorpalFix, Madly Enhanced, Dreamland and Extreme Overkill. The launcher’s **Add-ons** pane lists the source pages for the installed projects.
 
-## OTHER VR MODS
+## Other VR mods
 
-| Project | In VR |
+More PCVR projects by MonsterDeadWood.
+
+| Game | What to look for |
 | --- | --- |
-| [You Are Empty VRedux](https://github.com/Monsterdeadwood/YouAreEmptyAEVR) | Grab and throw props with Thunder as the sky changes around you. |
-| [TimeShift VR](https://github.com/Monsterdeadwood/TimeShiftVR) | Strike with a free hand or the weapon you’re holding. |
-| [Crysis 2 VRevamp](https://github.com/Monsterdeadwood/C2VR) | Lift enemies with telekinesis and switch which hand holds the weapon. |
-| [Alone in the Dark VR](https://github.com/Monsterdeadwood/AloneInTheDark2008VR) | Sweep a flashlight across the room or pick up a chair by hand. |
-
+| [Alone in the Dark (2008) VR](https://github.com/Monsterdeadwood/AloneInTheDark2008VR) | Tracked flashlight, item handling and stereo rendering. |
+| [Assassin’s Creed 1 VR](https://discord.com/channels/747967102895390741/1561892823492595742) | Altaïr’s movement, first-person views and cinematic experiments. |
+| [Battlefield 3 VRevamp](https://github.com/Monsterdeadwood/Battlefield-3-VRevamp) | Campaign VR, tracked weapon handling and day/night testing. |
+| [Burnout Paradise Remastered VR](https://github.com/Monsterdeadwood/BUrnOutPvr) | Stereo driving, VR camera and controller input for steering and boost. |
+| [CS:GO Legacy VR](https://github.com/Monsterdeadwood/CSGOVR) | Windows launcher, bot matches, LAN play and tracked weapon handling. |
+| Counter-Strike: Source VR | Early research into stereo rendering and head tracking. Private project. |
+| [Crysis 2 VR](https://github.com/Monsterdeadwood/C2VR) | Tracked weapon handling, telekinesis and time-of-day transitions. |
+| Insurgency VR | Early PCVR research project. Private project. |
+| [Metro 2033 (2010) VR](https://github.com/Monsterdeadwood/Metro2033VR) | The original PC release with VR weapon and physics experiments. |
+| [Rainbow Six Siege VR](https://github.com/Monsterdeadwood/SiegeVR) | Shadow Legacy PCVR alpha with a Windows launcher, solo PvE and LAN testing. |
+| [Shadowrun (2007) VR](https://github.com/Monsterdeadwood/ShadowrunVR) | Experimental OpenXR stereo, tracked weapons and controller-driven buy menus. |
+| [Splinter Cell: Double Agent VR](https://github.com/Monsterdeadwood/DoubleAgentVR) | Original Xbox campaign, OpenXR and a launcher that imports your disc image. |
+| [Star Wars: The Force Unleashed II VR](https://github.com/Monsterdeadwood/TFU2VR) | Tracked lightsabers and Force-grab experiments. |
+| [TimeShift VR](https://github.com/Monsterdeadwood/TimeShiftVR) | Slow, stop and reverse time from the VR controllers. |
+| [Titanfall 1 VR](https://github.com/Monsterdeadwood/Titanfall1VR) | Pilot gameplay and Titan cockpits, using the R1Delta launcher. |
+| [You Are Empty VRedux](https://github.com/Monsterdeadwood/YouAreEmptyAEVR) | A rework of the original game with an OpenXR playtest and atmospheric changes. |
